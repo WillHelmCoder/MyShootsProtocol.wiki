@@ -5,5 +5,5 @@ At MyShoots, we believe that the future of shooting sports deserves the same lev
 
 In the index you'll find some incons.
 
-📖 Means informative.
-💡 Ideas for the product.
+* 📖 Means informative.
+* 💡 Means Ideas for the product.
