@@ -158,6 +158,6 @@ Each station (or stand) represents a stop where the shooter performs a series of
 
 ## 🛠 Author
 
-This protocol was designed to create flexible scoring apps for shooting sports and adapt to any style of game or tournament.
+This protocol was designed by Guillermo Espínola for MyShoots.
 
 ---
