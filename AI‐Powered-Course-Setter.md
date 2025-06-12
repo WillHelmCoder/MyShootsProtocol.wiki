@@ -1,0 +1,3 @@
+# Introducing the AI-Powered Course Setter: A New Era in Shooting Sports Design
+
+Traditionally, designing a shooting course has relied on the creativity and experience of human course setters to configure traps, target types, and shooting sequences. With our new AI-Powered Course Setter, we bring intelligence and automation into this process. By understanding available field infrastructure — such as machines, target types, and discipline rules — the AI can autonomously generate diverse, balanced, and skill-appropriate shooting courses. This innovation not only saves time for clubs and instructors, but also enables adaptive training sessions tailored to a shooter's progress, making high-quality course design accessible anytime, anywhere.
